@@ -1,0 +1,43 @@
+{
+  "status": "MR working branch; not a formal release",
+  "files": [
+    {
+      "file": "ARRAY_R25_CUT02_Reproduction_Packet.zip",
+      "sha256": "f2527d188a20c1ed54484d20d0dcddf140c021f496a9bfa576556ada01fbae41",
+      "bytes": 145201,
+      "git_blob": "aa28caee17eb262ca7bc925fd37e1d7838b8699d"
+    },
+    {
+      "file": "ARRAY_CUT03_Native_Integration.zip",
+      "sha256": "07ad222a280fddc426ec87ca9f578eba7cd9c88c463e5b5fe7eb54ee26e209a8",
+      "bytes": 31087,
+      "git_blob": "e9a597148084e8dfd9ea588c5d04fcae6cc8b664"
+    },
+    {
+      "file": "ARRAY_CUT04_Evidence_Receipt_Validation.zip",
+      "sha256": "6753e85aed8f36555a5ed334614ee7b7900ab4f13a8d8561a55b99e49c74306b",
+      "bytes": 32769,
+      "git_blob": "4de7ffc5c33502ac6e550598326c28e73311416d"
+    },
+    {
+      "file": "ARRAY_CUT06_Publication_Figures.zip",
+      "sha256": "447840e27bf52f03fb806e0cd28eaebd45a17521be982ac038b9dbe582783695",
+      "bytes": 1173052,
+      "git_blob": "15ad66ee09b10743d4773b84a0f2142f1a80c0e2"
+    },
+    {
+      "file": "ARRAY_CUT07_Historical_Evidence_Recount.zip",
+      "sha256": "d8fd9cce668bce1c1de7f3b29a34ece54c324ac6f7ed2810bee161e81ec77366",
+      "bytes": 5340,
+      "git_blob": "46569160644b2368d5a45714456ba394ee4edd07"
+    }
+  ],
+  "limits": [
+    "CUT02 deterministic synthetic reproduction, not external validation",
+    "CUT03 normalized-evidence integration with repaired reference reconstruction, not historical source identity",
+    "CUT04 synthetic receipt validation under trusted registry",
+    "CUT06 figure candidates pending author approval",
+    "CUT07 archived-output recount, not full P3 generator recovery",
+    "RE2-TT raw replay pending; adaptive cost archive unrecovered"
+  ]
+}
