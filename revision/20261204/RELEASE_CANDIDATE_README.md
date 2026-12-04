@@ -56,3 +56,7 @@ See `revision/20261203/manifest.json` for SHA-256 hashes of archived CUT02/CUT03
 Before any public GitHub tag/Zenodo archive or manuscript claims: (1) confirm package file hashes and new CI; (2) close/qualify reviewer evidence per comment; (3) synchronize Main/SI/Response and DOCX exports; (4) bind final exact document and code hashes; (5) IVAA independent review; (6) PI HUMAN GATE.
 
 **This candidate is not the final journal release.**
+
+## CUT26 unified integrity entry point
+
+Run `python revision/20261204/verify_rc1.py` from the repository root. It checks the exact inventory, byte counts, SHA-256 and ZIP CRCs of five December 3 archives, then invokes the verified sequential packet runner. The root pytest collection also includes this gate. Archive identity does not establish full experimental reruns. CUT25 CI run 47267859289 completed successfully; CUT26 requires its own CI result.
