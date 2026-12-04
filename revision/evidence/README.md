@@ -25,3 +25,5 @@ Remaining evidence links and integrated CI are pending. No claim of complete pub
 - [R1.3 signed interaction](06_signed_interaction/README.md): `python revision/evidence/06_signed_interaction/verify.py` — original synthetic source and four regenerated output hashes; matched generator, not independent validation.
 
 - [R2.4 integration repair and complexity](07_r24_integration/README.md): deterministic repair replay and optional timing benchmark; not end-to-end WH performance.
+
+- [Shared evidence and gate aggregate](08_shared_gate/README.md): synthetic replay and retrospective aggregate arithmetic only; no case-level gate regeneration.

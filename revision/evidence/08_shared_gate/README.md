@@ -1,0 +1,3 @@
+# Shared evidence and witness gate
+
+Run `python revision/evidence/08_shared_gate/reproduce.py`. The 280-condition synthetic shared-evidence experiment regenerates two original output hashes. The N=90 witness gate component verifies author-derived aggregate counts and Wilson intervals only; case-level inputs and raw telemetry are not distributed here. This is not case-level gate regeneration. Full WH exact entitlement is zero in the synthetic experiment; W-T4 ties the full gate in the retrospective benchmark. Neither establishes superiority. The synthetic replay is not original Protocol 3-A or B.

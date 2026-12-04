@@ -9,6 +9,7 @@ TASKS=[
 ("development_predicate_reconstruction","revision/20261204/raw_replay/run.py"),
 ("signed_interaction","revision/evidence/06_signed_interaction/verify.py"),
 ("r24_integration_repair","revision/evidence/07_r24_integration/reproduce.py"),
+("shared_evidence_and_gate_aggregate","revision/evidence/08_shared_gate/reproduce.py"),
 ("historical_opaque_replay","revision/evidence/05_external_replay/reproduce.py")]
 def main():
     p=argparse.ArgumentParser(description=__doc__)
