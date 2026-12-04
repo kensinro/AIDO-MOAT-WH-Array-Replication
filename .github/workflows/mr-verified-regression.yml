@@ -3,7 +3,8 @@ on:
   push:
     branches: ['mr/array-d-26-06281-cut20']
     paths:
-      - 'revision/20261204/verified/**'
+      - 'revision/20261204/**'
+      - 'revision/20261203/**'
       - '.github/workflows/mr-verified-regression.yml'
   workflow_dispatch:
 permissions:
@@ -16,4 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - run: python revision/20261204/verified/run.py
+      - name: Verified sequential and archived packet integrity
+        run: python revision/20261204/verify_rc1.py
+      - name: Development replay predicate reconstruction (not raw-input regeneration)
+        run: python revision/20261204/raw_replay/run.py
