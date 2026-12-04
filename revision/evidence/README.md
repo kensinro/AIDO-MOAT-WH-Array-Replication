@@ -23,3 +23,5 @@ The baseline RC1 commit is 5fe7314fc392b228829c1c1557c214e386976073.
 Remaining evidence links and integrated CI are pending. No claim of complete public evidence coverage is made.
 
 - [R1.3 signed interaction](06_signed_interaction/README.md): `python revision/evidence/06_signed_interaction/verify.py` — original synthetic source and four regenerated output hashes; matched generator, not independent validation.
+
+- [R2.4 integration repair and complexity](07_r24_integration/README.md): deterministic repair replay and optional timing benchmark; not end-to-end WH performance.
