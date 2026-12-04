@@ -7,6 +7,7 @@ TASKS=[
 ("rca_scoring","revision/evidence/03_rca_comparators/recount.py"),
 ("archive_and_sequential_regression","revision/20261204/verify_rc1.py"),
 ("development_predicate_reconstruction","revision/20261204/raw_replay/run.py"),
+("signed_interaction","revision/evidence/06_signed_interaction/verify.py"),
 ("historical_opaque_replay","revision/evidence/05_external_replay/reproduce.py")]
 def main():
     p=argparse.ArgumentParser(description=__doc__)

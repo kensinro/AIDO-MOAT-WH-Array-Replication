@@ -21,3 +21,5 @@ The baseline RC1 commit is 5fe7314fc392b228829c1c1557c214e386976073.
 - [Historical opaque replay](05_external_replay/README.md): `sudo python revision/evidence/05_external_replay/reproduce.py` — archived feature/witness decision-stage replay in Linux chroot, not raw regeneration or fresh Gold scoring.
 
 Remaining evidence links and integrated CI are pending. No claim of complete public evidence coverage is made.
+
+- [R1.3 signed interaction](06_signed_interaction/README.md): `python revision/evidence/06_signed_interaction/verify.py` — original synthetic source and four regenerated output hashes; matched generator, not independent validation.
