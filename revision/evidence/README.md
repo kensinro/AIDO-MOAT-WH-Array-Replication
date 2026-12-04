@@ -18,4 +18,6 @@ The baseline RC1 commit is 5fe7314fc392b228829c1c1557c214e386976073.
 - [Historical case design](01_historical_protocols/README.md): `python revision/evidence/01_historical_protocols/recount_design.py` — reconstructs archived 372-case design inventory, not injection generation.
 - [Paired RCA scoring](03_rca_comparators/README.md): `python revision/evidence/03_rca_comparators/recount.py` — author-derived scoring rows, not raw prediction regeneration.
 
-Opaque replay and remaining evidence links are pending. No claim of complete public evidence coverage is made.
+- [Historical opaque replay](05_external_replay/README.md): `sudo python revision/evidence/05_external_replay/reproduce.py` — archived feature/witness decision-stage replay in Linux chroot, not raw regeneration or fresh Gold scoring.
+
+Remaining evidence links and integrated CI are pending. No claim of complete public evidence coverage is made.
