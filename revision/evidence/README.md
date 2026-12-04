@@ -13,4 +13,9 @@ Working integration branch, not a tagged release. Historical v0.2.1 and its DOI 
 
 Existing packets: [20261203 manifest](../20261203/manifest.json).
 The baseline RC1 commit is 5fe7314fc392b228829c1c1557c214e386976073.
-Additional comparator, historical design and opaque replay evidence is pending inspection and integration. No claim of complete public evidence coverage is made.
+## Additional evidence integrated
+
+- [Historical case design](01_historical_protocols/README.md): `python revision/evidence/01_historical_protocols/recount_design.py` — reconstructs archived 372-case design inventory, not injection generation.
+- [Paired RCA scoring](03_rca_comparators/README.md): `python revision/evidence/03_rca_comparators/recount.py` — author-derived scoring rows, not raw prediction regeneration.
+
+Opaque replay and remaining evidence links are pending. No claim of complete public evidence coverage is made.
