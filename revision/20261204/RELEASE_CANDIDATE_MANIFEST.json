@@ -1,0 +1,50 @@
+{
+  "schema": "AIDO-ARRAY-MR-RC1/1.0",
+  "candidate_id": "ARRAY-MR-RC1",
+  "prepared_on": "2026-12-04",
+  "status": "working-branch-candidate-not-released",
+  "baseline_verified_commit": "2066effa400cc123b1f3eea5a10ef63c4f811cd4",
+  "branch": "mr/array-d-26-06281-cut20",
+  "historical_release": {
+    "version": "v0.2.1",
+    "zenodo_doi": "10.5281/zenodo.22884399",
+    "contains_mr_extension": false
+  },
+  "verified_packet": {
+    "path": "revision/20261204/verified/CUT19.zip.b64",
+    "runner": "revision/20261204/verified/run.py",
+    "decoded_zip_sha256": "08d5adf36ba8ed582f488aa8e00641caa3fe5b3abf209de1aeeaca62a02f7e8c",
+    "verification": "runner verifies archive and member hashes, runs tests, and checks CSV byte equality",
+    "status": "previously verified at baseline; new RC commit CI pending"
+  },
+  "supporting_archives": {
+    "manifest": "revision/20261203/manifest.json",
+    "archived_on_branch": [
+      "ARRAY_R25_CUT02_Reproduction_Packet.zip",
+      "ARRAY_CUT03_Native_Integration.zip",
+      "ARRAY_CUT04_Evidence_Receipt_Validation.zip",
+      "ARRAY_CUT06_Publication_Figures.zip",
+      "ARRAY_CUT07_Historical_Evidence_Recount.zip"
+    ],
+    "integration_status": "separate archival packets; not all executed by verified CUT19 runner"
+  },
+  "excluded_or_unresolved": [
+    "CUT16 loose files (unverified draft)",
+    "RCAEval end-to-end raw telemetry replay",
+    "Historical V0.1 Python source recovery",
+    "Independent external topology attribution",
+    "Author-approved public release/Zenodo deposition"
+  ],
+  "reproducer": [
+    "python revision/20261204/verified/run.py",
+    "python -m pytest revision/20261204/verified/test_verified_packet.py -q"
+  ],
+  "review_gates": [
+    "CI at candidate commit",
+    "reviewer comments evidence closure",
+    "Manuscript/SI/Response/DOCX synchronization",
+    "SHA-256 final binding",
+    "IVAA independent validation",
+    "PI HUMAN GATE"
+  ]
+}
