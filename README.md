@@ -1,25 +1,49 @@
-# ARRAY Major Revision — reviewer quick start (working candidate)
+# ARRAY Major Revision — Reviewer Reproduction Quick Start (candidate)
 
-The tested MR snapshot is `5d33f328d108b28eec97d8b8f5c267452801c4c5`. The historical v0.2.1 instructions below remain valid for that historical release, not the full MR.
+This working branch supports the major revision of *Evidence-Bounded Supervisory Diagnosis of Compositional Failures in Modular Software Systems* (ARRAY-D-26-06281). The **tested MR evidence snapshot** is `293902140e0ccfd7dad2d64e7078ed45f8fd0b2b`. This commit is an author-controlled revision candidate, **not** a formal MR release or archival DOI. The v0.2.1 material below describes the separate historical release.
 
-## Reproduce the revision evidence
+## One-command MR evidence reproduction
 
-Use Python 3.11 (tested on Linux, Python 3.11.18) and Git. From a fresh checkout:
+Tested with GitHub Actions on Linux. Use Python 3.11 and Git:
 
 ```bash
 git clone https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication.git
 cd AIDO-MOAT-WH-Array-Replication
-git checkout 5d33f328d108b28eec97d8b8f5c267452801c4c5
+git checkout 293902140e0ccfd7dad2d64e7078ed45f8fd0b2b
 python reproduce_all.py
 ```
 
-Expected: seven PASS, one SKIPPED (historical opaque replay); report: `reproduction_report.json`. A failed task returns nonzero. For the optional eighth test, only in a disposable Linux environment with chroot privilege: `sudo python reproduce_all.py --include-isolated --report isolated_report.json`. Do not elevate privileges on a production machine. The latter configuration recorded eight PASS on GitHub-hosted Linux. Windows/macOS compatibility of the MR runner has not been established.
+Expected portable result: **8 PASS + 1 SKIPPED**, with JSON output in `reproduction_report.json`. The historical opaque replay requires opt-in and Linux chroot privilege; the portable mode explicitly skips it rather than presenting an unrun test as passed. Failed tasks return a nonzero exit code.
 
-- [Actual MR CI run](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/actions/runs/47333256032) (2 jobs successful).
-- [Original regression CI](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/actions/runs/47333256049) (6 jobs successful).
-- [Evidence index at tested commit](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/tree/5d33f328d108b28eec97d8b8f5c267452801c4c5/revision/evidence).
+Optional isolated reproduction, **only** in an appropriately privileged disposable Linux environment:
 
-These are author-controlled automated checks of specified archived evidence, not independent external replication, raw telemetry regeneration, or prospective Gold isolation. Formal MR release and archival DOI are pending.
+```bash
+sudo python reproduce_all.py --include-isolated --report isolated_report.json
+```
+
+Expected result in the author-controlled isolated CI environment: **9/9 PASS**. Never run this privileged command on a production machine.
+
+### Nine evidence modules
+
+1. `historical_design` — historical design recount
+2. `scope_certification` — bounded synthetic scope entitlement checks
+3. `rca_scoring` — matched candidate-set RCA comparator recount
+4. `archive_and_sequential_regression` — archived and bounded sequential checks
+5. `development_predicate_reconstruction` — development predicate reconstruction (not historical opaque telemetry recovery)
+6. `signed_interaction` — synthetic signed-interaction checks
+7. `r24_integration_repair` — integration parity and repair checks
+8. `shared_evidence_and_gate_aggregate` — shared-evidence negative results and aggregate witness gate checks
+9. `historical_opaque_replay` — opt-in isolated replay; no full raw telemetry-to-historical prediction regeneration claim
+
+### Verified author-controlled CI evidence
+
+- [MR CI: portable and isolated jobs passed](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/actions/runs/47341972775).
+- [Original regression CI: six jobs passed](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/actions/runs/47341972887).
+- [Evidence at frozen tested commit](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/tree/293902140e0ccfd7dad2d64e7078ed45f8fd0b2b/revision/evidence).
+
+These CI outcomes represent **author-controlled automated reproduction**, not independently performed external replication. The results do **not** establish broad RCA superiority, matched raw telemetry visibility, production effectiveness, prospective historical Gold isolation, or complete historical generator recovery. In the N=90 matched candidate-set comparator WH had 55/90 Gold source containment, compared with BARO 63/90 and MMBARO 62/90; WH must not be described as superior on that metric. The historical opaque replay and development predicate reconstruction have distinct evidentiary scopes. Published historical release v0.2.1 and DOI `10.5281/zenodo.22884399` are preserved and must not be overwritten. Formal MR release, new DOI, and submission require PI authorization.
+
+Windows/macOS MR reproduction and anonymous reviewer access have not yet been independently confirmed.
 
 ---
 
