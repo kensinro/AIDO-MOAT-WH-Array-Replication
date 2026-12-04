@@ -1,0 +1,6 @@
+# Retrospective paired RCA comparator scoring (R1.3 / R2.7)
+Run from repository root: python revision/evidence/03_rca_comparators/recount.py
+
+The 90 rows in derived_scores.csv project the archived author scoring table to fault stratum, WH candidate count, WH containment, Gold rank and execution status. Case identifiers and source names are omitted. Rank 0 means missing Gold rank; execution failure stays in the denominator. This is endpoint recount, not frozen ranking regeneration. Source scoring CSV SHA-256: 5f3be53090c9394cf009fc6c1f44a006d153356496244a63f6cbd499d33e19d8. Source paired ZIP SHA-256: 7ae35348270e00405d75e144af9377cffbe1e4674323394574027ed55fb55d5f. Predictor ZIP SHA-256: ea6bb55a4f05df5af04dfe229eeb7309647754c6e7ca6a2ea83c6121c3b68ca6.
+
+Historical BARO/MMBARO runs used transformed Train Ticket telemetry, 450 matched archive members; success 90/90 and 89/90. Same injection cases do not establish equal raw telemetry, preprocessing or windows. Historical Gold was reused; independent blindness is not established. No WH superiority claim. Third-party implementation files, full frozen rankings and transformed raw inputs are not redistributed in this packet; access/licensing and upstream provenance remain to be resolved. This directory supplements the RC1 evidence; it is not a formal release.
