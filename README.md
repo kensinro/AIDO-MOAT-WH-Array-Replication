@@ -1,6 +1,6 @@
 # ARRAY Major Revision — reviewer quick start (working candidate)
 
-The tested MR snapshot is `5b107fef7c9ec286d35b2b409305d50ad8b5fa63`. The historical v0.2.1 instructions below remain valid for that historical release, not the full MR.
+The tested MR snapshot is `5d33f328d108b28eec97d8b8f5c267452801c4c5`. The historical v0.2.1 instructions below remain valid for that historical release, not the full MR.
 
 ## Reproduce the revision evidence
 
@@ -9,15 +9,15 @@ Use Python 3.11 (tested on Linux, Python 3.11.18) and Git. From a fresh checkout
 ```bash
 git clone https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication.git
 cd AIDO-MOAT-WH-Array-Replication
-git checkout 5b107fef7c9ec286d35b2b409305d50ad8b5fa63
+git checkout 5d33f328d108b28eec97d8b8f5c267452801c4c5
 python reproduce_all.py
-````
+```
 
-Expected: five PASS, one SKIPPED (historical opaque replay); report: `reproduction_report.json`. A failed task returns nonzero. For the optional sixth test, only in a disposable Linux environment with chroot privilege: `sudo python reproduce_all.py --include-isolated --report isolated_report.json`. Do not elevate privileges on a production machine. The latter configuration recorded six PASS on GitHub-hosted Linux. Windows/macOS compatibility of the MR runner has not been established.
+Expected: seven PASS, one SKIPPED (historical opaque replay); report: `reproduction_report.json`. A failed task returns nonzero. For the optional eighth test, only in a disposable Linux environment with chroot privilege: `sudo python reproduce_all.py --include-isolated --report isolated_report.json`. Do not elevate privileges on a production machine. The latter configuration recorded eight PASS on GitHub-hosted Linux. Windows/macOS compatibility of the MR runner has not been established.
 
-- [Actual MR CI run](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/actions/runs/47325353667) (2 jobs successful).
-- [Original regression CI](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/actions/runs/47325353561) (6 jobs successful).
-- [Evidence index at tested commit](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/tree/5b107fef7c9ec286d35b2b409305d50ad8b5fa63/revision/evidence).
+- [Actual MR CI run](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/actions/runs/47333256032) (2 jobs successful).
+- [Original regression CI](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/actions/runs/47333256049) (6 jobs successful).
+- [Evidence index at tested commit](https://github.com/kensinro/AIDO-MOAT-WH-Array-Replication/tree/5d33f328d108b28eec97d8b8f5c267452801c4c5/revision/evidence).
 
 These are author-controlled automated checks of specified archived evidence, not independent external replication, raw telemetry regeneration, or prospective Gold isolation. Formal MR release and archival DOI are pending.
 
