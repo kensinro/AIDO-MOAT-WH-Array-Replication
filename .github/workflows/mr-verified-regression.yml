@@ -1,0 +1,19 @@
+name: MR verified regression
+on:
+  push:
+    branches: ['mr/array-d-26-06281-cut20']
+    paths:
+      - 'revision/20261204/verified/**'
+      - '.github/workflows/mr-verified-regression.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python revision/20261204/verified/run.py
